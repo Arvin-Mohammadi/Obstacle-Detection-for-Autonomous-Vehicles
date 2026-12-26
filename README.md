@@ -1,12 +1,30 @@
-# Autonomous-Vehicle-2020
+# Obstacle Detection for Autonomous Vehicles
 
-This repository is dedicated to study the following:
+![3-1024x630-1024x630](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/7c0e8572-2afd-472a-a1e6-e665990b3c47)
 
-- Simulation in CARLA
-- Image Detection using YOLO-V5
-- Distance Estimation Based on 2D Images
+# DRIVER MONITORING
 
-The newer version of this repository is available in the following [link](https://github.com/ArthasMenethil-A/Autonomous-Vehicle-2021)
+Driver monitoring plays a critical role in ensuring the safety and optimizing the performance of self-driving cars. These systems leverage a variety of sensors and technologies to track the driver's behavior and detect signs of distraction or impairment. In complex driving situations or emergencies, the system smoothly transitions control back to the human driver. Additionally, driver monitoring facilitates data-driven improvements in autonomous driving algorithms by learning from the driver's interactions and preferences. This essential safety feature continuously supports the development and validation of self-driving technology, providing a safer and more efficient driving experience. Our approach to this challenge involves utilizing Object Detection with Yolo Ultralytics (Yolo-V5). During driving, individuals commonly engage in dangerous activities such as:
+
+- Eating/Drinking
+- Drowsy Driving
+- Using a Phone
+  - Texting
+  - Speaking
+- Driving Under Influence (Alcohol, Drugs, etc)
+- Distracted Driving
+
+With Object Detection, we can accurately identify whether the driver is eating/drinking, drowsy, or speaking on the phone. However, for the other activities (Texting, Driving under the influence of drugs, Distracted Driving), Yolo-V5 or object detection, in general, may not be the most suitable approach. Let's proceed step by step. The first model we need to implement is Yolo-V5, using "Transfer Learning" to detect five classes for us:
+
+- `normal`: Driver at normal state of driving
+- `drowsy`: Driver at drowsy state while driving
+- `speaking`: Driver speaking on the phone while driving
+- `eating`: Driver eating while driving
+- `drinking`: Driver drinking while driving
+
+![Untitled-1](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/47b1a1e0-2eaa-4fc9-a8de-ed31a7fa96b9)
+
+By focusing on these classes, we can effectively monitor and enhance the safety of the driving experience.
 
 # CARLA
 
@@ -170,58 +188,37 @@ this function will detect the object and return the object width in **pixel** va
 1. in this step i'll introduce a good source for learning how object detection works: [object detection course](https://www.youtube.com/watch?v=yqkISICHH-U&ab_channel=NicholasRenotte)
    i've cleaned up and commented a bit on the source code of this course in this file so it might be a little easier to understand: [object detection file](https://github.com/ArthasMenethil-A/CARLA/blob/main/object%20detection/Training_model.ipynb)
 
-# Autonomous-Vehicle-2021
 
-This repository is dedicated to study the following:
 
-- A brief study of CNNs
-- Implementing Web-scraper for dataset gathering
-- Image Detection using YOLO-V5
 
-![3-1024x630-1024x630](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/7c0e8572-2afd-472a-a1e6-e665990b3c47)
 
-Overview:
 
-- Driver Monitoring
-  - Introduction
-  - Yolo-V5
-    - Convolutional Neural Networks (CNNs)
-    - Yolo-V5 Setup
-    - Yolo-V5 Training
-  - Dataset Preparation
-  - Results
 
-## DRIVER MONITORING
 
----
 
-Driver monitoring plays a critical role in ensuring the safety and optimizing the performance of self-driving cars. These systems leverage a variety of sensors and technologies to track the driver's behavior and detect signs of distraction or impairment. In complex driving situations or emergencies, the system smoothly transitions control back to the human driver. Additionally, driver monitoring facilitates data-driven improvements in autonomous driving algorithms by learning from the driver's interactions and preferences. This essential safety feature continuously supports the development and validation of self-driving technology, providing a safer and more efficient driving experience.
 
-### Introduction
 
----
 
-Our approach to this challenge involves utilizing Object Detection with Yolo Ultralytics (Yolo-V5). During driving, individuals commonly engage in dangerous activities such as:
 
-- Eating/Drinking
-- Drowsy Driving
-- Using a Phone
-  - Texting
-  - Speaking
-- Driving Under Influence (Alcohol, Drugs, etc)
-- Distracted Driving
 
-With Object Detection, we can accurately identify whether the driver is eating/drinking, drowsy, or speaking on the phone. However, for the other activities (Texting, Driving under the influence of drugs, Distracted Driving), Yolo-V5 or object detection, in general, may not be the most suitable approach. Let's proceed step by step. The first model we need to implement is Yolo-V5, using "Transfer Learning" to detect five classes for us:
 
-- `normal`: Driver at normal state of driving
-- `drowsy`: Driver at drowsy state while driving
-- `speaking`: Driver speaking on the phone while driving
-- `eating`: Driver eating while driving
-- `drinking`: Driver drinking while driving
 
-![Untitled-1](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/47b1a1e0-2eaa-4fc9-a8de-ed31a7fa96b9)
 
-By focusing on these classes, we can effectively monitor and enhance the safety of the driving experience.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Yolo-V5
 
