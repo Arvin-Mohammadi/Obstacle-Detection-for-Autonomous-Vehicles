@@ -1,8 +1,8 @@
 # Obstacle Detection for Autonomous Vehicles
 
-![3-1024x630-1024x630](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/7c0e8572-2afd-472a-a1e6-e665990b3c47)
+<img width=100% src="https://github.com/user-attachments/assets/9617d87f-67ef-4d26-ba29-89e88c5a1fd6" />
 
-# DRIVER MONITORING
+</br>
 
 Driver monitoring plays a critical role in ensuring the safety and optimizing the performance of self-driving cars. These systems leverage a variety of sensors and technologies to track the driver's behavior and detect signs of distraction or impairment. In complex driving situations or emergencies, the system smoothly transitions control back to the human driver. Additionally, driver monitoring facilitates data-driven improvements in autonomous driving algorithms by learning from the driver's interactions and preferences. This essential safety feature continuously supports the development and validation of self-driving technology, providing a safer and more efficient driving experience. Our approach to this challenge involves utilizing Object Detection with Yolo Ultralytics (Yolo-V5). During driving, individuals commonly engage in dangerous activities such as:
 
@@ -22,9 +22,15 @@ With Object Detection, we can accurately identify whether the driver is eating/d
 - `eating`: Driver eating while driving
 - `drinking`: Driver drinking while driving
 
-![Untitled-1](https://github.com/ArthasMenethil-A/Ghazal-Self-Driving-Car/assets/69509720/47b1a1e0-2eaa-4fc9-a8de-ed31a7fa96b9)
+</br>
+
+<img width=100% src="https://github.com/user-attachments/assets/d9718cf6-a682-4e67-b8f1-2a64ccd9143f" />
+
+</br>
 
 By focusing on these classes, we can effectively monitor and enhance the safety of the driving experience.
+
+</br>
 
 # CARLA
 
