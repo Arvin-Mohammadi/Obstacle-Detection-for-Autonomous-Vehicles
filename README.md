@@ -215,7 +215,11 @@ model = torch.hub.load('ultralytics/yolov5', 'custom', path='yolov5/runs/train/e
 
 The said method is from Nicholas Renotte YouTube Channel.
 
+</br>
+
 # Dataset Preparation
+
+</br>
 
 The web-scarper in the source files I found online for gathering images, all you need to do is to download the script and run the following command in your cmd:
 
